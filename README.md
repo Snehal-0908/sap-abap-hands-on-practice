@@ -1,2 +1,15 @@
-# sap-abap-hands-on-practice
-SAP ABAP hands-on practice project including data dictionary, internal tables, and report programming.
+# SAP ABAP Hands-on Practice
+
+##  Name
+Snehal Yogesh Natkar
+
+##  Description
+This project contains SAP ABAP practice exercises including:
+- Data Dictionary
+- Internal Tables
+- SQL Queries
+- Report Programming
+
+##  Technology
+SAP ABAP (S/4 HANA)
+
