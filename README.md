@@ -1,7 +1,7 @@
 # SAP ABAP Hands-on Practice
 
 ##  Name
-Snehal Yogesh Natkar
+Snehal yogesh Natkar
 
 ##  Description
 This project contains SAP ABAP practice exercises including:
